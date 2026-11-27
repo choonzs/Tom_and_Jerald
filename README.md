@@ -2,6 +2,13 @@
 
 A team-built **C++ side-scrolling game** featuring jetpack movement, fuel management, obstacle avoidance and a custom level editor. Built with **DigiPen's Alpha Engine** as a coursework project, January–March 2026.
 
+## Gameplay Demo
+
+
+https://github.com/user-attachments/assets/989d8824-52a2-480b-815a-81f060bef837
+
+
+
 ## At a glance
 
 - Jetpack gameplay with fuel pickups and obstacle collisions.
